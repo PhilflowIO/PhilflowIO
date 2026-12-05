@@ -3,7 +3,7 @@
 ## Open Source Contributions
 
 <!-- CONTRIB:START -->
-**13 merged pull requests in 6 upstream projects** · 17 more in review
+**14 merged pull requests in 7 upstream projects** · 17 more in review
 
 | Project | ★ | Merged |
 |:--|--:|:--|
@@ -11,6 +11,7 @@
 | <img src="https://avatars.githubusercontent.com/u/46783235?v=4&s=40" width="20" height="20" align="center"> **[zfutura/pycheval](https://github.com/zfutura/pycheval)**<br><sub>Factur-X/ZUGFeRD parsing and generation library for Python</sub> | 27 | [Merge Factur-X schema into existing PDF/A extension schemas](https://github.com/zfutura/pycheval/pull/70)<br>[Add payment means codes 54 and 68](https://github.com/zfutura/pycheval/pull/72) |
 | <img src="https://avatars.githubusercontent.com/u/294291659?v=4&s=40" width="20" height="20" align="center"> **[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)**<br><sub>Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server</sub> | 81.5k | [Fire post_compress in Anthropic cache mode](https://github.com/headroomlabs-ai/headroom/pull/5049) |
 | <img src="https://avatars.githubusercontent.com/u/213689629?v=4&s=40" width="20" height="20" align="center"> **[NVIDIA-NeMo/Speech](https://github.com/NVIDIA-NeMo/Speech)**<br><sub>A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)</sub> | 18.8k | [Find vLLM 0.33's chat parser for the prompt contract](https://github.com/NVIDIA-NeMo/Speech/pull/16505) |
+| <img src="https://avatars.githubusercontent.com/u/6154722?v=4&s=40" width="20" height="20" align="center"> **[microsoft/flint-chart](https://github.com/microsoft/flint-chart)**<br><sub>🪄 Flint is a visualization language that lets AI agents reliably create expressive, good-looking charts from simple, human-editable chart specs</sub> | 4.6k | [A missing value is not drawn as 0](https://github.com/microsoft/flint-chart/pull/190) |
 | <img src="https://avatars.githubusercontent.com/u/607198?v=4&s=40" width="20" height="20" align="center"> **[kewisch/ical.js](https://github.com/kewisch/ical.js)**<br><sub>Javascript parser for ics (rfc5545) and vcard (rfc6350) data</sub> | 1.2k | [Look up the offset of UTC times as UTC when converting between zones](https://github.com/kewisch/ical.js/pull/1050) |
 | <img src="https://avatars.githubusercontent.com/u/9290574?u=2db09b4065c86368d61a90c67d0bbc9370ac5b43&v=4&s=40" width="20" height="20" align="center"> **[natelindev/tsdav](https://github.com/natelindev/tsdav)**<br><sub>WebDAV, CALDAV, and CARDDAV client for js runtimes and the Browser</sub> | 362 | [Answer HTTP Digest challenges for authMethod 'Digest'](https://github.com/natelindev/tsdav/pull/284) |
 
@@ -19,6 +20,7 @@
 **Fixes adopted upstream by the maintainer:**
 
 - [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) (★ 23.3k): [Use correct n8n operator names in unary operator detection](https://github.com/czlonkowski/n8n-mcp/pull/596) → [landed](https://github.com/czlonkowski/n8n-mcp/pull/672)
+- [microsoft/flint-chart](https://github.com/microsoft/flint-chart) (★ 4.6k): [Skip missing values like Vega instead of counting them as 0](https://github.com/microsoft/flint-chart/issues/187) → [landed](https://github.com/microsoft/flint-chart/commit/c40378bff63216e354927526a89dfc19a6aace63)
 - [FDH2/UxPlay](https://github.com/FDH2/UxPlay) (★ 3.4k): [Keep unused AES-CTR keystream when a mirror frame is shorter than it](https://github.com/FDH2/UxPlay/pull/615) → [landed](https://github.com/FDH2/UxPlay/commit/b1be2bd26629f822fa1f6ebbdb0c3a2ed30aa62f)
 - [deedy5/primp](https://github.com/deedy5/primp) (★ 640): [Release GIL during builder + cache pyo3-log lookups](https://github.com/deedy5/primp/pull/141) → [landed](https://github.com/deedy5/primp/pull/142)
 - [omarroth/doubletake](https://github.com/omarroth/doubletake) (★ 179): [Send UDP media and timing to the RTSP peer's address](https://github.com/omarroth/doubletake/pull/74) → [landed](https://github.com/omarroth/doubletake/commit/37731387906372800314e3d8edd10292748af4fc)
