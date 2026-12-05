@@ -33,6 +33,12 @@ ADOPTED = {
     # "PR #74 supplied the core UDP diagnosis and live UxPlay verification".
     "https://github.com/omarroth/doubletake/pull/74": "https://github.com/omarroth/doubletake/commit/37731387906372800314e3d8edd10292748af4fc",
 }
+# Issues where I supplied the diagnosis and the maintainer wrote the fix
+# without a PR of mine. Also checked by hand: my issue URL -> their commit.
+CREDITED_ISSUES = {
+    # Changelog/release notes 1.2: "Credits @PhilflowIO ... for #187".
+    "https://github.com/microsoft/flint-chart/issues/187": "https://github.com/microsoft/flint-chart/commit/c40378bff63216e354927526a89dfc19a6aace63",
+}
 
 README = Path(__file__).resolve().parent.parent / "README.md"
 START, END = "<!-- CONTRIB:START -->", "<!-- CONTRIB:END -->"
@@ -75,6 +81,38 @@ def fetch(token: str) -> list[dict]:
         after = search["pageInfo"]["endCursor"]
 
 
+ISSUE_QUERY = """
+query($url: URI!) {
+  resource(url: $url) {
+    ... on Issue {
+      title url
+      repository { nameWithOwner url stargazerCount }
+    }
+  }
+}
+"""
+
+
+def fetch_issues(token: str) -> list[dict]:
+    issues = []
+    for url in CREDITED_ISSUES:
+        body = json.dumps({"query": ISSUE_QUERY, "variables": {"url": url}})
+        req = urllib.request.Request(
+            "https://api.github.com/graphql",
+            data=body.encode(),
+            headers={"Authorization": f"bearer {token}", "User-Agent": f"{USER}-profile"},
+        )
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            data = json.load(resp)
+        if "errors" in data:
+            raise RuntimeError(data["errors"])
+        issue = data["data"]["resource"]
+        if not issue:
+            raise RuntimeError(f"{url} is not an issue")
+        issues.append(issue)
+    return issues
+
+
 def stars(n: int) -> str:
     return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
 
@@ -86,7 +124,7 @@ def clean(title: str) -> str:
     return title[:1].upper() + title[1:]
 
 
-def render(prs: list[dict]) -> str:
+def render(prs: list[dict], issues: list[dict] = ()) -> str:
     merged, review, listed, adopted = defaultdict(list), defaultdict(list), {}, []
     for pr in prs:
         repo = pr["repository"]
@@ -131,12 +169,15 @@ def render(prs: list[dict]) -> str:
         lines += ["", "**In review:** " + " · ".join(
             f"[{n}]({repos[n]['url']}/pulls?q=author%3A{USER}+is%3Aopen) ({len(review[n])})" for n in open_order
         )]
+    # A credited issue and an adopted PR are the same outcome: my diagnosis,
+    # the maintainer's code. Both land in one list, ranked by stars.
+    landed = {**ADOPTED, **CREDITED_ISSUES}
+    adopted = sorted([*adopted, *issues], key=lambda p: -p["repository"]["stargazerCount"])
     if adopted:
-        adopted.sort(key=lambda p: -p["repository"]["stargazerCount"])
         lines += ["", "**Fixes adopted upstream by the maintainer:**", ""] + [
             f"- [{p['repository']['nameWithOwner']}]({p['repository']['url']}) "
             f"(★ {stars(p['repository']['stargazerCount'])}): "
-            f"[{clean(p['title'])}]({p['url']}) → [landed]({ADOPTED[p['url']]})"
+            f"[{clean(p['title'])}]({p['url']}) → [landed]({landed[p['url']]})"
             for p in adopted
         ]
     if listed:
@@ -148,7 +189,7 @@ def render(prs: list[dict]) -> str:
 
 def main() -> int:
     token = os.environ.get("GITHUB_TOKEN") or os.environ["GH_TOKEN"]
-    section = render(fetch(token))
+    section = render(fetch(token), fetch_issues(token))
     text = README.read_text()
     if START not in text or END not in text:
         sys.exit(f"markers {START} / {END} missing in {README}")
