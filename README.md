@@ -3,7 +3,7 @@
 ## Open Source Contributions
 
 <!-- CONTRIB:START -->
-**15 merged pull requests in 7 upstream projects** · 17 more in review
+**15 merged pull requests in 7 upstream projects** · 18 more in review
 
 | Project | ★ | Merged |
 |:--|--:|:--|
@@ -15,7 +15,7 @@
 | <img src="https://avatars.githubusercontent.com/u/607198?v=4&s=40" width="20" height="20" align="center"> **[kewisch/ical.js](https://github.com/kewisch/ical.js)**<br><sub>Javascript parser for ics (rfc5545) and vcard (rfc6350) data</sub> | 1.2k | [Look up the offset of UTC times as UTC when converting between zones](https://github.com/kewisch/ical.js/pull/1050) |
 | <img src="https://avatars.githubusercontent.com/u/9290574?u=2db09b4065c86368d61a90c67d0bbc9370ac5b43&v=4&s=40" width="20" height="20" align="center"> **[natelindev/tsdav](https://github.com/natelindev/tsdav)**<br><sub>WebDAV, CALDAV, and CARDDAV client for js runtimes and the Browser</sub> | 363 | [Answer HTTP Digest challenges for authMethod 'Digest'](https://github.com/natelindev/tsdav/pull/284) |
 
-**In review:** [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom/pulls?q=author%3APhilflowIO+is%3Aopen) (3) · [qax-os/excelize](https://github.com/qax-os/excelize/pulls?q=author%3APhilflowIO+is%3Aopen) (6) · [NVIDIA-NeMo/Speech](https://github.com/NVIDIA-NeMo/Speech/pulls?q=author%3APhilflowIO+is%3Aopen) (1) · [mlc-ai/xgrammar](https://github.com/mlc-ai/xgrammar/pulls?q=author%3APhilflowIO+is%3Aopen) (1) · [sabre-io/dav](https://github.com/sabre-io/dav/pulls?q=author%3APhilflowIO+is%3Aopen) (1) · [docker/mcp-registry](https://github.com/docker/mcp-registry/pulls?q=author%3APhilflowIO+is%3Aopen) (1) · [CynepMyx/deja](https://github.com/CynepMyx/deja/pulls?q=author%3APhilflowIO+is%3Aopen) (4)
+**In review:** [nodejs/node](https://github.com/nodejs/node/pulls?q=author%3APhilflowIO+is%3Aopen) (1) · [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom/pulls?q=author%3APhilflowIO+is%3Aopen) (3) · [qax-os/excelize](https://github.com/qax-os/excelize/pulls?q=author%3APhilflowIO+is%3Aopen) (6) · [NVIDIA-NeMo/Speech](https://github.com/NVIDIA-NeMo/Speech/pulls?q=author%3APhilflowIO+is%3Aopen) (1) · [mlc-ai/xgrammar](https://github.com/mlc-ai/xgrammar/pulls?q=author%3APhilflowIO+is%3Aopen) (1) · [sabre-io/dav](https://github.com/sabre-io/dav/pulls?q=author%3APhilflowIO+is%3Aopen) (1) · [docker/mcp-registry](https://github.com/docker/mcp-registry/pulls?q=author%3APhilflowIO+is%3Aopen) (1) · [CynepMyx/deja](https://github.com/CynepMyx/deja/pulls?q=author%3APhilflowIO+is%3Aopen) (4)
 
 **Fixes adopted upstream by the maintainer:**
 
@@ -23,7 +23,7 @@
 - [microsoft/flint-chart](https://github.com/microsoft/flint-chart) (★ 4.6k): [Skip missing values like Vega instead of counting them as 0](https://github.com/microsoft/flint-chart/issues/187) → [landed](https://github.com/microsoft/flint-chart/commit/c40378bff63216e354927526a89dfc19a6aace63)
 - [FDH2/UxPlay](https://github.com/FDH2/UxPlay) (★ 3.4k): [Keep unused AES-CTR keystream when a mirror frame is shorter than it](https://github.com/FDH2/UxPlay/pull/615) → [landed](https://github.com/FDH2/UxPlay/commit/b1be2bd26629f822fa1f6ebbdb0c3a2ed30aa62f)
 - [deedy5/primp](https://github.com/deedy5/primp) (★ 640): [Release GIL during builder + cache pyo3-log lookups](https://github.com/deedy5/primp/pull/141) → [landed](https://github.com/deedy5/primp/pull/142)
-- [omarroth/doubletake](https://github.com/omarroth/doubletake) (★ 179): [Send UDP media and timing to the RTSP peer's address](https://github.com/omarroth/doubletake/pull/74) → [landed](https://github.com/omarroth/doubletake/commit/37731387906372800314e3d8edd10292748af4fc)
+- [omarroth/doubletake](https://github.com/omarroth/doubletake) (★ 180): [Send UDP media and timing to the RTSP peer's address](https://github.com/omarroth/doubletake/pull/74) → [landed](https://github.com/omarroth/doubletake/commit/37731387906372800314e3d8edd10292748af4fc)
 
 **Listed in:** [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (★ 98.9k)
 <!-- CONTRIB:END -->
