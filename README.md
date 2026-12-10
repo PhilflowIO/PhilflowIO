@@ -23,8 +23,8 @@
 - [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) (★ 23.4k): [Use correct n8n operator names in unary operator detection](https://github.com/czlonkowski/n8n-mcp/pull/596) → [landed](https://github.com/czlonkowski/n8n-mcp/pull/672)
 - [microsoft/flint-chart](https://github.com/microsoft/flint-chart) (★ 4.6k): [Skip missing values like Vega instead of counting them as 0](https://github.com/microsoft/flint-chart/issues/187) → [landed](https://github.com/microsoft/flint-chart/commit/c40378bff63216e354927526a89dfc19a6aace63)
 - [FDH2/UxPlay](https://github.com/FDH2/UxPlay) (★ 3.4k): [Keep unused AES-CTR keystream when a mirror frame is shorter than it](https://github.com/FDH2/UxPlay/pull/615) → [landed](https://github.com/FDH2/UxPlay/commit/b1be2bd26629f822fa1f6ebbdb0c3a2ed30aa62f)
-- [deedy5/primp](https://github.com/deedy5/primp) (★ 644): [Release GIL during builder + cache pyo3-log lookups](https://github.com/deedy5/primp/pull/141) → [landed](https://github.com/deedy5/primp/pull/142)
-- [omarroth/doubletake](https://github.com/omarroth/doubletake) (★ 184): [Send UDP media and timing to the RTSP peer's address](https://github.com/omarroth/doubletake/pull/74) → [landed](https://github.com/omarroth/doubletake/commit/37731387906372800314e3d8edd10292748af4fc)
+- [deedy5/primp](https://github.com/deedy5/primp) (★ 643): [Release GIL during builder + cache pyo3-log lookups](https://github.com/deedy5/primp/pull/141) → [landed](https://github.com/deedy5/primp/pull/142)
+- [omarroth/doubletake](https://github.com/omarroth/doubletake) (★ 185): [Send UDP media and timing to the RTSP peer's address](https://github.com/omarroth/doubletake/pull/74) → [landed](https://github.com/omarroth/doubletake/commit/37731387906372800314e3d8edd10292748af4fc)
 
 **Listed in:** [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (★ 99k)
 <!-- CONTRIB:END -->
