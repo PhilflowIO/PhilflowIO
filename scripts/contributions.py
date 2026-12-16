@@ -17,8 +17,9 @@ from collections import defaultdict
 from pathlib import Path
 
 USER = "PhilflowIO"
-# Repos that are mine under another owner, not upstream work.
-OWN_OWNERS = {"PhilflowIO", "PhilflowIOOrg"}
+# Repos that are mine under another owner, not upstream work. Listed by hand:
+# my org memberships are private, so the workflow token cannot discover them.
+OWN_OWNERS = {"PhilflowIO", "PhilflowIOOrg", "Raven-meeting-platform"}
 # Merged PRs that only add a list entry for one of my projects.
 LISTING_REPOS = {"punkpeye/awesome-mcp-servers", "modelcontextprotocol/servers"}
 # Closed PRs whose fix the maintainer re-landed in their own PR. GitHub has no
