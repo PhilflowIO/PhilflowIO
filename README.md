@@ -26,7 +26,7 @@
 - [deedy5/primp](https://github.com/deedy5/primp) (★ 649): [Release GIL during builder + cache pyo3-log lookups](https://github.com/deedy5/primp/pull/141) → [landed](https://github.com/deedy5/primp/pull/142)
 - [omarroth/doubletake](https://github.com/omarroth/doubletake) (★ 194): [Send UDP media and timing to the RTSP peer's address](https://github.com/omarroth/doubletake/pull/74) → [landed](https://github.com/omarroth/doubletake/commit/37731387906372800314e3d8edd10292748af4fc)
 
-**Listed in:** [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (★ 99.3k)
+**Listed in:** [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (★ 99.4k)
 <!-- CONTRIB:END -->
 
 ## Contribution Snake
